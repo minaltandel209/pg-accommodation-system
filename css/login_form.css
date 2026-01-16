@@ -1,0 +1,46 @@
+.login-container {
+    width: 300px;
+    margin: 70px auto;
+    padding: 20px;
+    border: 1px solid #e5bebe;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      display:flexbox;
+      justify-content: center;
+      align-items: center;
+      margin-top: 150px; /* Form ko neeche shift karega */
+     
+  
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    border: 1;
+    font-weight: bold;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  input {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  button {
+    padding: 10px;
+    background-color: red;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #030603;
+  }
+   p {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+   } 

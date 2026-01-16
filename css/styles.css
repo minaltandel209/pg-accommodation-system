@@ -1,0 +1,140 @@
+.section-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+    display: inline-block;
+    color: #111;
+    text-transform: uppercase;
+}
+
+.section-title::before,
+.section-title::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 3px;
+    background-color: red;
+    top: 50%;
+}
+
+.section-title::before {
+    left: -20px;
+    transform: rotate(-20deg);
+}
+
+.section-title::after {
+    right: -20px;
+    transform: rotate(20deg);
+}
+
+/* Center the title */
+.title-container {
+    text-align: center;
+    margin: 40px 0;
+}
+body {
+font-family: 'Poppins', sans-serif;
+background-color: #f8f9fa;
+margin: 0;
+padding: 0;
+}
+
+.pg-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between; /* Spacing between PGs */
+gap: 20px;
+padding: 40px 20px;
+max-width: 1200px;
+margin: auto;
+}
+
+.pg-card {
+background: #ffffff;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+overflow: hidden;
+transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+width: 32%; /* 3 PG ek row me */
+min-width: 280px;
+}
+
+.pg-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.pg-image img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+
+.pg-details {
+padding: 15px;
+text-align: center;
+}
+
+.pg-details h2 {
+font-size: 18px;
+color: #333;
+margin-bottom: 8px;
+}
+
+.pg-details p {
+font-size: 14px;
+color: #666;
+margin: 5px 0;
+}
+
+.price {
+font-weight: bold;
+color: #007bff;
+font-size: 16px;
+}
+
+.pg-badge {
+background-color: #ff5a5f;
+color: white;
+font-size: 12px;
+padding: 5px 10px;
+border-radius: 4px;
+display: inline-block;
+margin-top: 10px;
+}
+
+.details-btn {
+background: linear-gradient(to right, #007bff, #0056b3);
+color: white;
+border: none;
+padding: 12px 15px;
+margin-top: 12px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 14px;
+transition: background 0.3s;
+display: block;
+width: 80%;
+margin: 10px auto;
+}
+
+.details-btn:hover {
+background: linear-gradient(to right, #0056b3, #003f80);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+.pg-card {
+width: 48%; /* 2 PG ek row me chhoti screen par */
+}
+}
+
+@media (max-width: 768px) {
+.pg-container {
+justify-content: center; /* Mobile view me center kare */
+}
+.pg-card {
+width: 100%; /* Mobile view me ek row me 1 PG */
+}
+}

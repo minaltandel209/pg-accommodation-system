@@ -1,0 +1,15 @@
+<?php
+// Start session
+session_start();
+
+// Unset all session variables
+session_unset();
+
+// Destroy session
+session_destroy();
+
+// Redirect to login page
+header("Location: ../home.php");
+exit;
+
+?>
